@@ -1,0 +1,64 @@
+.container__clients {
+    background: #403E3B;
+    color: #fff;
+    height: 410px;
+    display: flex;
+    
+}
+
+.clients {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 1160px;
+    
+   
+}
+
+.about__clients {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 460px;
+}
+
+.icons__clients {
+    width: 430px;
+    height: 290px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-left: 6%;
+    
+
+}
+
+.icons__1, .icons__2 {
+    display: flex;
+    justify-content: space-between;
+    width: 430px;
+    align-items: center;
+}
+
+.prior__clients{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color:#ECE7E4; 
+}
+
+.tittle__clients {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 38px;
+    color:#FFFFFF;
+}
+
+.info__clients {
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 24px;
+    color:#ECE7E4;
+}
