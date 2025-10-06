@@ -1,0 +1,37 @@
+.container__nextProject {
+    background: #CEC4BC;
+    height: 314px;
+    display: flex;
+}
+
+.nextProject__obj {
+    width: 1250px;
+    margin-left: 5%;
+    margin-right: 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.next_project-text {
+    width: 576px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.get__touch {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color:#645C55;
+}
+
+.next__project-tex {
+    font-size: 40px;
+    line-height: 40px;
+    font-weight: 400;
+    color:#1B1A1A;
+}

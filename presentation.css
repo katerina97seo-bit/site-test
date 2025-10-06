@@ -1,0 +1,62 @@
+.main {
+    display: flex;
+
+}
+
+.basic__main, .background__main {
+    display: flex;
+    justify-content: space-between;
+}
+.basic__main {
+    width: 50%;
+    background-color: #ECE7E4;
+    display: grid;
+    grid-auto-flow: row;
+    grid-template-rows: auto;
+    gap: 1.2em;
+    justify-content: center;
+    padding-left: 8%;
+    padding-top: 8%;
+}
+
+.background__main {
+    background-image: url(/img/hero1.png);
+    width: 50%;
+    
+}
+
+.info__main {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #645C55;
+}
+
+
+.tittle__main {
+    font-size: 64px;
+    font-weight: 400;
+    line-height: 70.4px;
+    letter-spacing: 0%;
+    color:#1B1A1A;
+}
+
+.tittle__text {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color:#403E3B;
+    max-width: 80%;
+}
+
+.read__more {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0.4px;
+    color:#1B1A1A;
+    padding-bottom: 20%;
+}
