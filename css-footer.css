@@ -1,0 +1,26 @@
+footer {
+    margin-left: 5%;
+}
+
+.footer__logo {
+   margin: 4% 0 2% 0;
+}
+
+.footer__obj {
+    width: 1250px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer__obj-text {
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 5%;
+}
+
+.footer__text {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+    color:#645C55;
+}
